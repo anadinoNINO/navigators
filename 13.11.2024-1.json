@@ -1,0 +1,25 @@
+{
+    "name": "Michele Wright",
+    "age": 11,
+    "address": {
+        "street": "Walters Way",
+        "city": "Woodtown",
+        "state": "Louisiana",
+        "zip": "11145"
+    },
+    "contact": {
+        "phone": "+1-375-546-3220x924",
+        "servicePhone": "800741125"
+    },
+    "birthday": "2014-24-05",
+    "ip": "125.49.30.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit impact century pressure current hundred director college. Production range vote sit make possible. Interest design peace teacher behavior.",
+        "bio": "Actually Congress official production. Window reality place hit within wide.\nSet still easy oil. Party learn how later. Process service event theory when. Fill would draw image current easy cost."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
