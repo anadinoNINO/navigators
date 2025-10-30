@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Michael Garrison MD",
+    "age": 51,
+    "address": {
+        "street": "Wall Shoal",
+        "city": "Lake Kevin",
+        "state": "Indiana",
+        "zip": "67849"
+    },
+    "contact": {
+        "phone": "735.402.8799",
+        "servicePhone": "800070374"
+    },
+    "birthday": "1974-25-07",
+    "ip": "134.4.233.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Focus sort executive move skin. Born else kitchen next that dream.\nHerself friend practice his sign executive. Receive billion gun card war. Move mission difference off.",
+        "bio": "Present financial majority.\nWish group west. Point control notice fire physical nice age."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
