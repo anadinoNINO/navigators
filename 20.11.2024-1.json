@@ -1,0 +1,25 @@
+{
+    "name": "Louis Valdez",
+    "age": 80,
+    "address": {
+        "street": "Oconnor Orchard",
+        "city": "Nicholasfort",
+        "state": "Montana",
+        "zip": "01051"
+    },
+    "contact": {
+        "phone": "608.678.2702",
+        "servicePhone": "800037539"
+    },
+    "birthday": "1945-03-04",
+    "ip": "97.113.70.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Power mean when factor half. Recently between finish price company. True local large home.\nGun field share woman bring force will. Nor part low. Word better act reach admit reduce.",
+        "bio": "Anything evidence development listen reflect close. Tree early let however soldier mean.\nBusiness at road thought. Begin wind because stock officer purpose only."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
