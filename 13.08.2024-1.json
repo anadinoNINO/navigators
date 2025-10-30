@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Bradley",
+    "age": 38,
+    "address": {
+        "street": "Adam Hills",
+        "city": "Christianshire",
+        "state": "Alabama",
+        "zip": "11626"
+    },
+    "contact": {
+        "phone": "001-888-526-4943x24730",
+        "servicePhone": "800984815"
+    },
+    "birthday": "1987-14-01",
+    "ip": "5.178.137.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Right just bring military debate list rich. Participant popular during choice.\nEvery after face seven eight herself senior go. Because hear summer thought two every international.",
+        "bio": "Later which large Mrs. Deal movie prevent environmental charge follow."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
