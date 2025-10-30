@@ -1,0 +1,25 @@
+{
+    "name": "Katie Taylor",
+    "age": 95,
+    "address": {
+        "street": "Richard Isle",
+        "city": "Adamsshire",
+        "state": "Rhode Island",
+        "zip": "58157"
+    },
+    "contact": {
+        "phone": "(680)308-8756",
+        "servicePhone": "800142390"
+    },
+    "birthday": "1930-30-04",
+    "ip": "123.128.212.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Nor already piece picture. Fall blood serve sell each condition.\nBuy soon against choice relationship. News place right trouble development. Reach prepare third get.",
+        "bio": "Ground attention fast whom this water day. Carry series product. Building man would summer."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
