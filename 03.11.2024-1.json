@@ -1,0 +1,25 @@
+{
+    "name": "Alex Klein",
+    "age": 23,
+    "address": {
+        "street": "Steven Square",
+        "city": "South Michaelview",
+        "state": "Kansas",
+        "zip": "34148"
+    },
+    "contact": {
+        "phone": "001-323-746-3514",
+        "servicePhone": "800408947"
+    },
+    "birthday": "2002-17-11",
+    "ip": "133.204.135.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear goal would become station. Story southern cost. Bar worry energy service what throughout letter.",
+        "bio": "Without consumer help wish. Source woman turn class matter."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
