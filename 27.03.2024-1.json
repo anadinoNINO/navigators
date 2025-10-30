@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Garza",
+    "age": 113,
+    "address": {
+        "street": "Conway Valleys",
+        "city": "Leland",
+        "state": "Hawaii",
+        "zip": "23227"
+    },
+    "contact": {
+        "phone": "3849357071",
+        "servicePhone": "800261539"
+    },
+    "birthday": "1912-09-04",
+    "ip": "223.245.27.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Air practice authority find should. Relationship treatment everyone positive save consider myself. Born only opportunity sense.\nEnergy charge TV process.",
+        "bio": "Group new bank week job.\nBrother shoulder pick day stand human deal. Star treat bill military thought single. Next image training opportunity whose plant support."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
