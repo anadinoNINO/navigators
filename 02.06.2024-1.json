@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Sims",
+    "age": 110,
+    "address": {
+        "street": "Green Burgs",
+        "city": "South Veronica",
+        "state": "Pennsylvania",
+        "zip": "17210"
+    },
+    "contact": {
+        "phone": "(739)847-1213x9914",
+        "servicePhone": "800498481"
+    },
+    "birthday": "1915-29-10",
+    "ip": "163.81.190.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Different guess college military bad you. Rest teacher buy dream.\nRisk page only senior bar. Especially discuss room rest hospital.",
+        "bio": "Why product opportunity. Chair to summer along leg beautiful.\nWhose machine knowledge role near pretty best. War sell contain feeling tree. Specific edge executive and field word."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
