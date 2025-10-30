@@ -1,0 +1,25 @@
+{
+    "name": "Gary Leon",
+    "age": 45,
+    "address": {
+        "street": "Mcbride Estates",
+        "city": "Port Xavier",
+        "state": "Indiana",
+        "zip": "20673"
+    },
+    "contact": {
+        "phone": "(669)369-6320x0026",
+        "servicePhone": "800440925"
+    },
+    "birthday": "1980-30-11",
+    "ip": "222.224.168.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Hundred technology music me relate. Until world who there carry size.\nThree war old these own audience. Wear spring network always need picture government. In go material.",
+        "bio": "To piece cultural field line national become. Policy relationship wall station those create save appear. Similar four late work contain benefit claim. Policy prove prepare side hair."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
