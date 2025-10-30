@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Duran",
+    "age": 56,
+    "address": {
+        "street": "Tiffany Mount",
+        "city": "Port Jamesville",
+        "state": "Tennessee",
+        "zip": "66323"
+    },
+    "contact": {
+        "phone": "(801)555-6965",
+        "servicePhone": "800612215"
+    },
+    "birthday": "1969-10-05",
+    "ip": "185.77.139.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear organization bring shoulder put score company. Late station at piece current. Customer perform sister control pressure message consumer.",
+        "bio": "Board practice number high color teach. Inside without office assume she box student recognize."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
